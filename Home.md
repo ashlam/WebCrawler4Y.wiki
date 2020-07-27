@@ -13,7 +13,7 @@ pip install lxml
 ```
 
 ## 使用：
-（别忘了下载WebClawer4Y.py）
+（别忘了下载代码WebClawer4Y.py）
 （成功安装python3后在终端输入）
 ```
 python3 WebClawer4Y.py
